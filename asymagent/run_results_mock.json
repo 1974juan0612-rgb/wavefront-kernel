@@ -1,0 +1,45 @@
+{
+  "mode": "mock",
+  "accuracy": 1.0,
+  "avg_tokens": 137.82558139534885,
+  "total_cost": 0.0237,
+  "avg_cost": 0.000276,
+  "correct": 86,
+  "total": 86,
+  "by_category": {
+    "math": {
+      "accuracy": 1.0,
+      "avg_tokens": 81.16666666666667
+    },
+    "factual": {
+      "accuracy": 1.0,
+      "avg_tokens": 93.16666666666667
+    },
+    "science": {
+      "accuracy": 1.0,
+      "avg_tokens": 180.3030303030303
+    },
+    "temporal": {
+      "accuracy": 1.0,
+      "avg_tokens": 166.92307692307693
+    },
+    "regulatory": {
+      "accuracy": 1.0,
+      "avg_tokens": 112.75
+    }
+  },
+  "by_action": {
+    "respond": {
+      "accuracy": 1.0,
+      "avg_tokens": 136.41975308641975
+    },
+    "reason": {
+      "accuracy": 1.0,
+      "avg_tokens": 169.4431818181818
+    },
+    "search": {
+      "accuracy": 1.0,
+      "avg_tokens": 158.0
+    }
+  }
+}

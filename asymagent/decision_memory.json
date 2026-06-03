@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-06-02T16:48:28.264082",
+    "question": "Test?",
+    "uncertainty": {
+      "G": 0.3979,
+      "U_c": 0.5833,
+      "U_r": 0.4114,
+      "U_e": 0.0,
+      "level": "medium"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 50,
+      "rounds": 1,
+      "response_length": 20
+    }
+  }
+]

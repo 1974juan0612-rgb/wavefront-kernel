@@ -1,0 +1,272 @@
+[
+  {
+    "timestamp": "2026-06-02T17:01:16.616724",
+    "question": "¿Cuánto es 2+2?",
+    "uncertainty": {
+      "G": 0.0511541438766307,
+      "U_c": 0.12788535969157674,
+      "U_r": 0,
+      "U_e": 0,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 91,
+      "rounds": 1,
+      "response_length": 18
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.618731",
+    "question": "¿Capital de Francia?",
+    "uncertainty": {
+      "G": 0.14551032441022055,
+      "U_c": 0.18533989748458227,
+      "U_r": 0.1784359135409691,
+      "U_e": 0,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 97,
+      "rounds": 1,
+      "response_length": 35
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.620737",
+    "question": "¿Raíz cuadrada de 144?",
+    "uncertainty": {
+      "G": 0.009535993769927,
+      "U_c": 0.018739047972318484,
+      "U_r": 0,
+      "U_e": 0.010201872904998036,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 96,
+      "rounds": 1,
+      "response_length": 18
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.622234",
+    "question": "¿Quién escribió Cien Años de Soledad?",
+    "uncertainty": {
+      "G": 0.09096511360688497,
+      "U_c": 0.09408812440813932,
+      "U_r": 0.11785313677518175,
+      "U_e": 0.030943045667782665,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 116,
+      "rounds": 1,
+      "response_length": 31
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.624751",
+    "question": "¿Cómo funciona la fotosíntesis?",
+    "uncertainty": {
+      "G": 0.2788026627505175,
+      "U_c": 0.3680501033035984,
+      "U_r": 0.2810958999623563,
+      "U_e": 0.09572130722067812,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 136,
+      "rounds": 1,
+      "response_length": 64
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.628502",
+    "question": "¿Por qué el cielo es azul?",
+    "uncertainty": {
+      "G": 0.2859916489393367,
+      "U_c": 0.3759854601274675,
+      "U_r": 0.32179587609692567,
+      "U_e": 0.03439557224789711,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 146,
+      "rounds": 1,
+      "response_length": 64
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.634526",
+    "question": "¿Qué causa las estaciones?",
+    "uncertainty": {
+      "G": 0.15682085493235756,
+      "U_c": 0.1953530483516734,
+      "U_r": 0.18222969079911516,
+      "U_e": 0.028938796360210718,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 2,
+    "outcome": {
+      "tokens": 256,
+      "rounds": 2,
+      "response_length": 65
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.636534",
+    "question": "¿Diferencia entre ADN y ARN?",
+    "uncertainty": {
+      "G": 0.21250041364116187,
+      "U_c": 0.26221341662837416,
+      "U_r": 0.2273320961424929,
+      "U_e": 0.08341104266407504,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 141,
+      "rounds": 1,
+      "response_length": 65
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.642606",
+    "question": "¿Precio actual del petróleo?",
+    "uncertainty": {
+      "G": 0.2807575655787369,
+      "U_c": 0.3125339505031218,
+      "U_r": 0.18563056830176944,
+      "U_e": 0.407458790283902,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 4,
+    "outcome": {
+      "tokens": 250,
+      "rounds": 4,
+      "response_length": 20
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.648879",
+    "question": "¿Quién ganó elecciones EEUU 2024?",
+    "uncertainty": {
+      "G": 0.22048006639672996,
+      "U_c": 0.2611299785623138,
+      "U_r": 0.125016082520562,
+      "U_e": 0.33010820981789807,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 2,
+    "outcome": {
+      "tokens": 111,
+      "rounds": 2,
+      "response_length": 20
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.650886",
+    "question": "¿Temperatura hoy en Madrid?",
+    "uncertainty": {
+      "G": 0.2724871611285778,
+      "U_c": 0.28155740094055026,
+      "U_r": 0.20423722236560754,
+      "U_e": 0.39084655903057325,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 88,
+      "rounds": 1,
+      "response_length": 20
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.654901",
+    "question": "¿Cotización de Nvidia hoy?",
+    "uncertainty": {
+      "G": 0.243026852208312,
+      "U_c": 0.21824636998114494,
+      "U_r": 0.21314834942128072,
+      "U_e": 0.35234482223670854,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 88,
+      "rounds": 1,
+      "response_length": 20
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.661335",
+    "question": "¿Ley IA vigente en UE?",
+    "uncertainty": {
+      "G": 0.2873955829634015,
+      "U_c": 0.3327386286370815,
+      "U_r": 0.1860483336622678,
+      "U_e": 0.39940399021830897,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 4,
+    "outcome": {
+      "tokens": 147,
+      "rounds": 4,
+      "response_length": 20
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.665058",
+    "question": "¿Salario mínimo España 2026?",
+    "uncertainty": {
+      "G": 0.2831912151953663,
+      "U_c": 0.2827351644405509,
+      "U_r": 0.2501615109636387,
+      "U_e": 0.350162725168452,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 88,
+      "rounds": 1,
+      "response_length": 20
+    }
+  },
+  {
+    "timestamp": "2026-06-02T17:01:16.669221",
+    "question": "¿Normativa protección datos México?",
+    "uncertainty": {
+      "G": 0.2423105386630052,
+      "U_c": 0.255381972315263,
+      "U_r": 0.19476953593446444,
+      "U_e": 0.31124967681557103,
+      "level": "low"
+    },
+    "action": "respond",
+    "round": 1,
+    "outcome": {
+      "tokens": 88,
+      "rounds": 1,
+      "response_length": 20
+    }
+  }
+]

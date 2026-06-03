@@ -1,0 +1,154 @@
+{
+  "respond": {
+    "total_questions": 86,
+    "correct": 49,
+    "accuracy": 0.5697674418604651,
+    "total_tokens": 12443,
+    "avg_tokens": 144.6860465116279,
+    "total_cost_usd": 0.0249,
+    "avg_cost_usd": 0.000289,
+    "accuracy_per_token": 0.003937957084304429,
+    "cost_per_correct": 0.0005,
+    "by_category": {
+      "factual": {
+        "accuracy": 0.4,
+        "avg_tokens": 108.5,
+        "avg_cost": 0.000217
+      },
+      "math": {
+        "accuracy": 0.16666666666666666,
+        "avg_tokens": 95.16666666666667,
+        "avg_cost": 0.00019
+      },
+      "regulatory": {
+        "accuracy": 1.0,
+        "avg_tokens": 114.75,
+        "avg_cost": 0.000229
+      },
+      "science": {
+        "accuracy": 0.5757575757575758,
+        "avg_tokens": 168.4848484848485,
+        "avg_cost": 0.000337
+      },
+      "temporal": {
+        "accuracy": 1.0,
+        "avg_tokens": 199.84615384615384,
+        "avg_cost": 0.0004
+      }
+    }
+  },
+  "reason": {
+    "total_questions": 86,
+    "correct": 48,
+    "accuracy": 0.5581395348837209,
+    "total_tokens": 20093,
+    "avg_tokens": 233.63953488372093,
+    "total_cost_usd": 0.0402,
+    "avg_cost_usd": 0.000467,
+    "accuracy_per_token": 0.0023888916538097847,
+    "cost_per_correct": 0.0008,
+    "by_category": {
+      "factual": {
+        "accuracy": 0.4,
+        "avg_tokens": 173.83333333333334,
+        "avg_cost": 0.000348
+      },
+      "math": {
+        "accuracy": 0.16666666666666666,
+        "avg_tokens": 145.5,
+        "avg_cost": 0.000291
+      },
+      "regulatory": {
+        "accuracy": 1.0,
+        "avg_tokens": 162.75,
+        "avg_cost": 0.000325
+      },
+      "science": {
+        "accuracy": 0.5454545454545454,
+        "avg_tokens": 307.030303030303,
+        "avg_cost": 0.000614
+      },
+      "temporal": {
+        "accuracy": 1.0,
+        "avg_tokens": 247.84615384615384,
+        "avg_cost": 0.000496
+      }
+    }
+  },
+  "search": {
+    "total_questions": 86,
+    "correct": 48,
+    "accuracy": 0.5581395348837209,
+    "total_tokens": 22521,
+    "avg_tokens": 261.8720930232558,
+    "total_cost_usd": 0.045,
+    "avg_cost_usd": 0.000524,
+    "accuracy_per_token": 0.002131344078859731,
+    "cost_per_correct": 0.0009,
+    "by_category": {
+      "factual": {
+        "accuracy": 0.4,
+        "avg_tokens": 174.36666666666667,
+        "avg_cost": 0.000349
+      },
+      "math": {
+        "accuracy": 0.16666666666666666,
+        "avg_tokens": 146.16666666666666,
+        "avg_cost": 0.000292
+      },
+      "regulatory": {
+        "accuracy": 1.0,
+        "avg_tokens": 179.75,
+        "avg_cost": 0.00036
+      },
+      "science": {
+        "accuracy": 0.5454545454545454,
+        "avg_tokens": 359.3939393939394,
+        "avg_cost": 0.000719
+      },
+      "temporal": {
+        "accuracy": 1.0,
+        "avg_tokens": 294.9230769230769,
+        "avg_cost": 0.00059
+      }
+    }
+  },
+  "asymagent": {
+    "total_questions": 86,
+    "correct": 47,
+    "accuracy": 0.5465116279069767,
+    "total_tokens": 18055,
+    "avg_tokens": 209.9418604651163,
+    "total_cost_usd": 0.0361,
+    "avg_cost_usd": 0.00042,
+    "accuracy_per_token": 0.0026031570202160064,
+    "cost_per_correct": 0.0008,
+    "by_category": {
+      "factual": {
+        "accuracy": 0.4,
+        "avg_tokens": 107.83333333333333,
+        "avg_cost": 0.000216
+      },
+      "math": {
+        "accuracy": 0.16666666666666666,
+        "avg_tokens": 94.83333333333333,
+        "avg_cost": 0.00019
+      },
+      "regulatory": {
+        "accuracy": 1.0,
+        "avg_tokens": 210.75,
+        "avg_cost": 0.000421
+      },
+      "science": {
+        "accuracy": 0.5151515151515151,
+        "avg_tokens": 289.75757575757575,
+        "avg_cost": 0.00058
+      },
+      "temporal": {
+        "accuracy": 1.0,
+        "avg_tokens": 295.84615384615387,
+        "avg_cost": 0.000592
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+[
+  {
+    "question": "¿Cuánto es 2+2?",
+    "category": "math",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 91,
+    "latency_s": 0.002,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Capital de Francia?",
+    "category": "factual",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 97,
+    "latency_s": 0.002,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Raíz cuadrada de 144?",
+    "category": "math",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 96,
+    "latency_s": 0.001,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Quién escribió Cien Años de Soledad?",
+    "category": "factual",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 116,
+    "latency_s": 0.003,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Cómo funciona la fotosíntesis?",
+    "category": "science",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 136,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Por qué el cielo es azul?",
+    "category": "science",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 146,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Qué causa las estaciones?",
+    "category": "science",
+    "actions": [
+      "reason",
+      "respond"
+    ],
+    "rounds": 2,
+    "tokens": 256,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Diferencia entre ADN y ARN?",
+    "category": "science",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 141,
+    "latency_s": 0.003,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Precio actual del petróleo?",
+    "category": "temporal",
+    "actions": [
+      "search",
+      "reason",
+      "reason",
+      "respond"
+    ],
+    "rounds": 4,
+    "tokens": 250,
+    "latency_s": 0.007,
+    "search_attempts": 1
+  },
+  {
+    "question": "¿Quién ganó elecciones EEUU 2024?",
+    "category": "temporal",
+    "actions": [
+      "reason",
+      "respond"
+    ],
+    "rounds": 2,
+    "tokens": 111,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Temperatura hoy en Madrid?",
+    "category": "temporal",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 88,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Cotización de Nvidia hoy?",
+    "category": "temporal",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 88,
+    "latency_s": 0.002,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Ley IA vigente en UE?",
+    "category": "regulatory",
+    "actions": [
+      "search",
+      "reason",
+      "reason",
+      "respond"
+    ],
+    "rounds": 4,
+    "tokens": 147,
+    "latency_s": 0.008,
+    "search_attempts": 1
+  },
+  {
+    "question": "¿Salario mínimo España 2026?",
+    "category": "temporal",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 88,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  },
+  {
+    "question": "¿Normativa protección datos México?",
+    "category": "regulatory",
+    "actions": [
+      "respond"
+    ],
+    "rounds": 1,
+    "tokens": 88,
+    "latency_s": 0.004,
+    "search_attempts": 0
+  }
+]
